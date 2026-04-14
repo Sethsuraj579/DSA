@@ -1,0 +1,6 @@
+item_id,name,quantity,price,sku
+1,Apple,200,36000.0,f442be6b-6abf-46db-a4be-fcfc8c0a4ed2
+2,Orange,30,20000.0,5186570d-5e99-4f51-86a6-1d96b31dcfba
+3,Watermelon,50,4000.0,899e61a8-6530-45aa-9af9-8a6b17bac692
+4,Pear,45,39800.0,0bc09405-c814-409b-877b-51b56d891238
+6,Cheery,60,40000.0,8c549a7b-fbb2-4ac3-aabc-365af1ac162a
