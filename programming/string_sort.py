@@ -1,3 +1,5 @@
+# Why here is the code for string sorting problem.
+# The goal is to check if the characters in the string are consecutive in ASCII order.
 for _ in range(int(input())):
     s = input()
 
